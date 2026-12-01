@@ -72,6 +72,7 @@ END
 
 ## OUTPUT(Ascending order)
 
+<img width="1904" height="1068" alt="Screenshot 2026-10-24 143731" src="https://github.com/user-attachments/assets/94863283-6c6b-4031-b79b-e083587aa038" />
 
 
 ---
@@ -138,6 +139,7 @@ END
 
 ## OUTPUT(Descending order)
 
+<img width="1535" height="862" alt="Screenshot 2026-10-24 143001" src="https://github.com/user-attachments/assets/e7b1b8b6-195b-4da1-9ab4-18584b0a994d" />
 
 
 ---
