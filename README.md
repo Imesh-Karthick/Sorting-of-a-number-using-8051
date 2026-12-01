@@ -31,14 +31,45 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
 18. Stop the program.
 ---
 
+## FLOWCHART (ASCENDING ORDER)
+<img width="1199" height="1312" alt="image" src="https://github.com/user-attachments/assets/732c00d5-8130-471a-ba6c-b0b79ff404f8" />
+
+
 ## Program (Ascending order)
 
 ```asm
+ORG 0000H
 
+        MOV R4,#04H
+
+AGAIN:  MOV R3,#04H
+        MOV R0,#30H
+
+LOOP1:  MOV A,@R0
+        MOV B,A
+        INC R0
+        MOV A,@R0
+        CJNE A,B,CONTINUE
+
+CONTINUE:
+        JNC SKIP
+        MOV @R0,B
+        DEC R0
+        MOV @R0,A
+        INC R0
+
+SKIP:   DJNZ R3,LOOP1
+        DJNZ R4,AGAIN
+
+STOP:   SJMP STOP
+
+END
 
 
 
 ```
+
+
 ## OUTPUT(Ascending order)
 
 
@@ -64,14 +95,47 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
 16. The sorted elements are stored in descending order in memory locations 30H to 34H.
 17. Stop the program.
 ---
+
+## FLOWCHART (Descending order)
+<img width="1199" height="1312" alt="image" src="https://github.com/user-attachments/assets/a64623e1-a656-410a-a526-8161c406a30f" />
+
+
 ## Program (Descending order)
 
 ```asm
+ORG 0000H
 
+        MOV R4,#04H
+
+AGAIN:  MOV R3,#04H
+        MOV R0,#30H
+
+LOOP1:  MOV A,@R0
+        MOV B,A
+        INC R0
+        MOV A,@R0
+        CJNE A,B,CONTINUE
+
+CONTINUE:
+        JC SKIP
+        MOV @R0,B
+        DEC R0
+        MOV @R0,A
+        INC R0
+
+SKIP:   DJNZ R3,LOOP1
+        DJNZ R4,AGAIN
+
+STOP:   SJMP STOP
+
+END
 
 
 
 ```
+
+
+
 ## OUTPUT(Descending order)
 
 
