@@ -72,7 +72,22 @@ END
 
 ## OUTPUT(Ascending order)
 
-<img width="1904" height="1068" alt="Screenshot 2026-10-24 143731" src="https://github.com/user-attachments/assets/94863283-6c6b-4031-b79b-e083587aa038" />
+## BEFORE SORTING
+
+<img width="1600" height="802" alt="image" src="https://github.com/user-attachments/assets/81543373-869e-4522-a784-18da8d901dbe" />
+
+## AFTER SORTING
+
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/bff4f472-94d6-4b56-be74-8a4b21809876" />
+
+## TABLE
+
+
+|Step|R4 OUTER LOOP|R3 INNER LOOP|30H|31H|32H|33H|34H|OPERATION|
+|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+|INITIAL|04H|04H|34H|20H|50H|FFH|23H|--|
+|1|04H|04H|20H|34H|50H|FFH|23H|$\color{red}{\text{Hello World}}$|
+|2|
 
 
 ---
@@ -139,7 +154,15 @@ END
 
 ## OUTPUT(Descending order)
 
-<img width="1535" height="862" alt="Screenshot 2026-10-24 143001" src="https://github.com/user-attachments/assets/e7b1b8b6-195b-4da1-9ab4-18584b0a994d" />
+## BEFORE SORTING
+<img width="1600" height="822" alt="image" src="https://github.com/user-attachments/assets/517227fa-ae10-44ee-bff0-6836b0bf817a" />
+
+
+
+## AFTER SORTING
+
+<img width="1600" height="834" alt="image" src="https://github.com/user-attachments/assets/83256eb9-9033-4e6a-ba9f-8fa7afb21740" />
+
 
 
 ---
