@@ -86,8 +86,23 @@ END
 |Step|R4 OUTER LOOP|R3 INNER LOOP|30H|31H|32H|33H|34H|OPERATION|
 |--------|--------|--------|--------|--------|--------|--------|--------|--------|
 |INITIAL|04H|04H|34H|20H|50H|FFH|23H|--|
-|1|04H|04H|20H|34H|50H|FFH|23H|$\color{red}{\text{Hello World}}$|
-|2|
+|1|04H|04H|20H|34H|50H|FFH|23H|![Swap](https://img.shields.io/badge/SWAP-red) |
+|2|	04H	|	03H	|	20H	|	34H	|	50H	|	FFH	|	23H	|![NO Swap](https://img.shields.io/badge/NOSWAP-green)|
+|3|	04H	|	02H	|	20H	|	34H	|	50H	|	FFH	|	23H	|![NO Swap](https://img.shields.io/badge/NOSWAP-green)	|
+|4|	04H	|	01H	|	20H	|	34H	|	50H	|	23H	|	FFH	|![Swap](https://img.shields.io/badge/SWAP-red)|
+|5|	03H	|	04H	|	20H	|	34H	|	50H	|	23H	|	FFH	|	No swap	|
+|6|	03H	|	03H	|	20H	|	34H	|	50H	|	23H	|	FFH	|	No swap	|
+|7|	03H	|	02H	|	20H	|	34H	|	23H	|	50H	|	FFH	|![Swap](https://img.shields.io/badge/SWAP-red)|
+|8|	03H	|	01H	|	20H	|	34H	|	23H	|	50H	|	FFH	|	No swap	|
+|9|	02H	|	04H	|	20H	|	34H	|	23H	|	50H	|	FFH	|	No swap	|
+|10|	02H	|	03H	|	20H	|	23H	|	34H	|	50H	|	FFH	|![Swap](https://img.shields.io/badge/SWAP-red)|
+|11|	02H	|	02H	|	20H	|	23H	|	34H	|	50H	|	FFH	|	No swap	|
+|12|	02H	|	01H	|	20H	|	23H	|	34H	|	50H	|	FFH	|	No swap	|
+|13|	01H	|	04H	|	20H	|	23H	|	34H	|	50H	|	FFH	|	No swap	|
+|14|	01H	|	03H	|	20H	|	23H	|	34H	|	50H	|	FFH	|	No swap	|
+|15|	01H	|	02H	|	20H	|	23H	|	34H	|	50H	|	FFH	|	No swap	|
+|16|	01H	|	01H	|	20H	|	23H	|	34H	|	50H	|	FFH	|	No swap	|
+|FINAL|	00H	|	00H	|	20H	|	23H	|	34H	|	50H	|	FFH	|	STOP	|
 
 
 ---
